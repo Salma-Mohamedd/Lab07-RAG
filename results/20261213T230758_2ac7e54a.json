@@ -1,0 +1,45 @@
+{
+  "run_id": "20261213T230758_2ac7e54a",
+  "timestamp_utc": "2026-12-13T23:07:58.789986+00:00",
+  "dataset": "advanced",
+  "experiment": "B",
+  "question_id": "Q1",
+  "question": "Who was Henry Clerval, and how did he help Victor when Victor was ill?",
+  "embedding": "minilm",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "top_k": 3,
+  "thinking": false,
+  "model": "qwen3.5:4b",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 2048
+  },
+  "source_sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+  "retrieval_s": 0.406,
+  "generation_s": 14.0514,
+  "total_s": 14.486,
+  "ollama_load_s": 0.0719,
+  "done_reason": "stop",
+  "status": "ok",
+  "thinking_output_present": false,
+  "answer": "Henry Clerval was the son of a merchant in Geneva who possessed singular talent and loved enterprise, hardship, and danger [chunk_0048]. The provided context does not contain enough information to describe how Henry helped Victor when Victor was ill.",
+  "chunks": [
+    {
+      "id": "chunk_0048",
+      "text": "f the lake, at the distance of rather more than a\nleague from the city. We resided principally in the latter, and the\nlives of my parents were passed in considerable seclusion. It was my\ntemper to avoid a crowd and to attach myself fervently to a few. I was\nindifferent, therefore, to my school-fellows in general; but I united\nmyself in the bonds of the closest friendship to one among them. Henry\nClerval was the son of a merchant of Geneva. He was a boy of singular\ntalent and fancy. He loved enterprise, hardship, and even danger for\nits own sake. He was deeply read in books of chivalry and romance. He\ncomposed heroic songs and began to write many a tale of enchantment and\nknightly adventure. He tried to make us act plays and to enter into\nmasquerades, in which the characters were drawn from the heroes of\nRoncesvalles, of the Round Table of King Arthur, and the chivalrous\ntrain who shed their blood to redeem the holy sepulchre from the hands\nof the infidels.",
+      "cosine_distance": 0.4297679662704468
+    },
+    {
+      "id": "chunk_0128",
+      "text": "phonse Frankenstein.\n\n\n\n“Geneva, May 12th, 17—.”\n\n\n\nClerval, who had watched my countenance as I read this letter, was\nsurprised to observe the despair that succeeded the joy I at first\nexpressed on receiving news from my friends. I threw the letter on the\ntable, and covered my face with my hands.\n\n“My dear Frankenstein,” exclaimed Henry, when he perceived me\nweep with bitterness, “are you always to be unhappy? My dear friend,\nwhat has happened?”\n\nI motioned him to take up the letter, while I walked up and down the\nroom in the extremest agitation. Tears also gushed from the eyes of\nClerval, as he read the account of my misfortune.\n\n“I can offer you no consolation, my friend,” said he;\n“your disaster is irreparable. What do you intend to do?”\n\n“To go instantly to Geneva: come with me, Henry, to order the horses.”\n\nDuring our walk, Clerval endeavoured to say a few words of consolation;\nhe could only express his heartfelt sympathy. “Poor William!” said he,",
+      "cosine_distance": 0.46962493658065796
+    },
+    {
+      "id": "chunk_0064",
+      "text": "the sight of those that remained to me, and above\nall, I desired to see my sweet Elizabeth in some degree consoled.\n\nShe indeed veiled her grief and strove to act the comforter to us all.\nShe looked steadily on life and assumed its duties with courage and\nzeal. She devoted herself to those whom she had been taught to call\nher uncle and cousins. Never was she so enchanting as at this time,\nwhen she recalled the sunshine of her smiles and spent them upon us.\nShe forgot even her own regret in her endeavours to make us forget.\n\nThe day of my departure at length arrived. Clerval spent the last\nevening with us. He had endeavoured to persuade his father to permit\nhim to accompany me and to become my fellow student, but in vain. His\nfather was a narrow-minded trader and saw idleness and ruin in the\naspirations and ambition of his son. Henry deeply felt the misfortune\nof being debarred from a liberal education. He said little, but when",
+      "cosine_distance": 0.4766935706138611
+    }
+  ]
+}

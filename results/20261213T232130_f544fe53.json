@@ -1,0 +1,35 @@
+{
+  "run_id": "20261213T232130_f544fe53",
+  "timestamp_utc": "2026-12-13T23:21:30.675282+00:00",
+  "dataset": "advanced",
+  "experiment": "C",
+  "question_id": "Q2",
+  "question": "How did Elizabeth Lavenza become part of Victor's family?",
+  "embedding": "nomic",
+  "embedding_model": "nomic-embed-text",
+  "top_k": 1,
+  "thinking": false,
+  "model": "qwen3.5:4b",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 2048
+  },
+  "source_sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+  "retrieval_s": 3.3833,
+  "generation_s": 28.8216,
+  "total_s": 32.2328,
+  "ollama_load_s": 0.1598,
+  "done_reason": "stop",
+  "status": "ok",
+  "thinking_output_present": false,
+  "answer": "Elizabeth Lavenza became part of Victor's family after her rustic guardians prevailed on them to yield their charge to him. They consulted their village priest, who agreed that keeping her in poverty would be unfair given the protection Providence had afforded her [chunk_0045]. Consequently, she was brought to Victor's home as his more than sister and beloved companion [chunk_0045].",
+  "chunks": [
+    {
+      "id": "chunk_0045",
+      "text": "prevailed on her rustic guardians to yield their\ncharge to her. They were fond of the sweet orphan. Her presence had seemed\na blessing to them, but it would be unfair to her to keep her in poverty\nand want when Providence afforded her such powerful protection. They\nconsulted their village priest, and the result was that Elizabeth Lavenza\nbecame the inmate of my parents’ house—my more than\nsister—the beautiful and adored companion of all my occupations and\nmy pleasures.\n\nEveryone loved Elizabeth. The passionate and almost reverential\nattachment with which all regarded her became, while I shared it, my\npride and my delight. On the evening previous to her being brought to\nmy home, my mother had said playfully, “I have a pretty present for my\nVictor—tomorrow he shall have it.” And when, on the morrow, she\npresented Elizabeth to me as her promised gift, I, with childish\nseriousness, interpreted her words literally and looked upon Elizabeth",
+      "cosine_distance": 0.25367265939712524
+    }
+  ]
+}

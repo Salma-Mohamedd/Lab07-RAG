@@ -1,0 +1,35 @@
+{
+  "run_id": "20261213T231703_314c555f",
+  "timestamp_utc": "2026-12-13T23:17:03.976793+00:00",
+  "dataset": "advanced",
+  "experiment": "WARMUP",
+  "question_id": "Q1",
+  "question": "Who was Henry Clerval, and how did he help Victor when Victor was ill?",
+  "embedding": "nomic",
+  "embedding_model": "nomic-embed-text",
+  "top_k": 1,
+  "thinking": false,
+  "model": "qwen3.5:4b",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 2048
+  },
+  "source_sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+  "retrieval_s": 3.5447,
+  "generation_s": 23.5513,
+  "total_s": 27.1423,
+  "ollama_load_s": 0.0312,
+  "done_reason": "stop",
+  "status": "ok",
+  "thinking_output_present": false,
+  "answer": "Henry Clerval is Victor's cousin who wrote a letter confirming that Victor was recovering from his illness. He helped by providing this intelligence to calm the narrator's apprehensions about Victor's condition [chunk_0107]. The context does not specify other actions Clerval took during Victor's sickness, only that he sent news of improvement [chunk_0107].",
+  "chunks": [
+    {
+      "id": "chunk_0107",
+      "text": ", very ill, and even the constant letters of dear\nkind Henry are not sufficient to reassure me on your account. You are\nforbidden to write—to hold a pen; yet one word from you, dear Victor,\nis necessary to calm our apprehensions. For a long time I have thought\nthat each post would bring this line, and my persuasions have\nrestrained my uncle from undertaking a journey to Ingolstadt. I have\nprevented his encountering the inconveniences and perhaps dangers of so\nlong a journey, yet how often have I regretted not being able to\nperform it myself! I figure to myself that the task of attending on\nyour sickbed has devolved on some mercenary old nurse, who could never\nguess your wishes nor minister to them with the care and affection of\nyour poor cousin. Yet that is over now: Clerval writes that indeed\nyou are getting better. I eagerly hope that you will confirm this\nintelligence soon in your own handwriting.\n\n“Get well—and return to us. You will find a happy, cheerful home and",
+      "cosine_distance": 0.24953532218933105
+    }
+  ]
+}

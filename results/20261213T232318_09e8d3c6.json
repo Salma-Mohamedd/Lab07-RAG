@@ -1,0 +1,35 @@
+{
+  "run_id": "20261213T232318_09e8d3c6",
+  "timestamp_utc": "2026-12-13T23:23:18.995885+00:00",
+  "dataset": "advanced",
+  "experiment": "C",
+  "question_id": "Q3",
+  "question": "Who is Robert Walton writing his letters to?",
+  "embedding": "nomic",
+  "embedding_model": "nomic-embed-text",
+  "top_k": 1,
+  "thinking": false,
+  "model": "qwen3.5:4b",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 2048
+  },
+  "source_sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+  "retrieval_s": 6.6147,
+  "generation_s": 23.6463,
+  "total_s": 30.2993,
+  "ollama_load_s": 0.0627,
+  "done_reason": "stop",
+  "status": "ok",
+  "thinking_output_present": false,
+  "answer": "Robert Walton is writing his letters to his affectionate brother, R. Walton [chunk_0009]. The text also indicates he is addressing Mrs. Saville in England [chunk_0009]. Therefore, the recipients of his correspondence are his brother and Mrs. Saville.",
+  "chunks": [
+    {
+      "id": "chunk_0009",
+      "text": "r\nlove and kindness.\n\nYour affectionate brother,\n\nR. Walton\n\n\n\n\nLetter 2\n\n_To Mrs. Saville, England._\n\nArchangel, 28th March, 17—.\n\n\nHow slowly the time passes here, encompassed as I am by frost and snow!\nYet a second step is taken towards my enterprise. I have hired a\nvessel and am occupied in collecting my sailors; those whom I have\nalready engaged appear to be men on whom I can depend and are certainly\npossessed of dauntless courage.\n\nBut I have one want which I have never yet been able to satisfy, and the\nabsence of the object of which I now feel as a most severe evil, I have no\nfriend, Margaret: when I am glowing with the enthusiasm of success, there\nwill be none to participate my joy; if I am assailed by disappointment, no\none will endeavour to sustain me in dejection. I shall commit my thoughts\nto paper, it is true; but that is a poor medium for the communication of\nfeeling. I desire the company of a man who could sympathise with me, whose",
+      "cosine_distance": 0.2901778817176819
+    }
+  ]
+}

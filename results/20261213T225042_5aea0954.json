@@ -1,0 +1,35 @@
+{
+  "run_id": "20261213T225042_5aea0954",
+  "timestamp_utc": "2026-12-13T22:50:42.280124+00:00",
+  "dataset": "simple",
+  "experiment": "DEMO",
+  "question_id": "CUSTOM",
+  "question": "Who founded TechFlow?",
+  "embedding": "minilm",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "top_k": 1,
+  "thinking": false,
+  "model": "qwen3.5:4b",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 2048
+  },
+  "source_sha256": "c71276a10d7c6f4d76ad315567bd3379f7ce0aa9e5415e6ab03bc1aa747dd7c4",
+  "retrieval_s": 34.2267,
+  "generation_s": 35.0881,
+  "total_s": 69.3646,
+  "ollama_load_s": 19.7903,
+  "done_reason": "stop",
+  "status": "ok",
+  "thinking_output_present": false,
+  "answer": "TechFlow was founded by Jane Doe [chunk_0000].",
+  "chunks": [
+    {
+      "id": "chunk_0000",
+      "text": "The company \"TechFlow\" was founded in 2024 by Jane Doe.",
+      "cosine_distance": 0.1658766269683838
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "run_id": "20261213T235650_effd0bd7",
+  "timestamp_utc": "2026-12-13T23:56:50.448998+00:00",
+  "dataset": "advanced",
+  "experiment": "E",
+  "question_id": "Q2",
+  "question": "How did Elizabeth Lavenza become part of Victor's family?",
+  "embedding": "nomic",
+  "embedding_model": "nomic-embed-text",
+  "top_k": 3,
+  "thinking": true,
+  "model": "qwen3.5:4b",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 2048
+  },
+  "source_sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+  "retrieval_s": 3.3704,
+  "generation_s": 288.44,
+  "total_s": 291.839,
+  "ollama_load_s": 0.0332,
+  "done_reason": "stop",
+  "status": "ok",
+  "thinking_output_present": true,
+  "answer": "Elizabeth Lavenza became part of Victor's family when her rustic guardians yielded their charge to his parents after consulting a village priest [chunk_0045]. This arrangement made her the inmate of his parents' house and his more than sister [chunk_0045].",
+  "chunks": [
+    {
+      "id": "chunk_0045",
+      "text": "prevailed on her rustic guardians to yield their\ncharge to her. They were fond of the sweet orphan. Her presence had seemed\na blessing to them, but it would be unfair to her to keep her in poverty\nand want when Providence afforded her such powerful protection. They\nconsulted their village priest, and the result was that Elizabeth Lavenza\nbecame the inmate of my parents’ house—my more than\nsister—the beautiful and adored companion of all my occupations and\nmy pleasures.\n\nEveryone loved Elizabeth. The passionate and almost reverential\nattachment with which all regarded her became, while I shared it, my\npride and my delight. On the evening previous to her being brought to\nmy home, my mother had said playfully, “I have a pretty present for my\nVictor—tomorrow he shall have it.” And when, on the morrow, she\npresented Elizabeth to me as her promised gift, I, with childish\nseriousness, interpreted her words literally and looked upon Elizabeth",
+      "cosine_distance": 0.25367265939712524
+    },
+    {
+      "id": "chunk_0388",
+      "text": "my father, although they might only serve as the\ndecorations of my tragedy. Through my father’s exertions a part of\nthe inheritance of Elizabeth had been restored to her by the Austrian\ngovernment. A small possession on the shores of Como belonged to her. It\nwas agreed that, immediately after our union, we should proceed to Villa\nLavenza and spend our first days of happiness beside the beautiful lake\nnear which it stood.\n\nIn the meantime I took every precaution to defend my person in case the\nfiend should openly attack me. I carried pistols and a dagger\nconstantly about me and was ever on the watch to prevent artifice, and\nby these means gained a greater degree of tranquillity. Indeed, as the\nperiod approached, the threat appeared more as a delusion, not to be\nregarded as worthy to disturb my peace, while the happiness I hoped for\nin my marriage wore a greater appearance of certainty as the day fixed\nfor its solemnisation drew nearer and I heard it continually spoken of",
+      "cosine_distance": 0.31423062086105347
+    },
+    {
+      "id": "chunk_0115",
+      "text": "affection, and his many letters; we are sincerely\ngrateful. Adieu! my cousin; take care of yourself; and, I entreat\nyou, write!\n\n“Elizabeth Lavenza.\n\n\n“Geneva, March 18th, 17—.”\n\n\n\n“Dear, dear Elizabeth!” I exclaimed, when I had read her\nletter: “I will write instantly and relieve them from the anxiety\nthey must feel.” I wrote, and this exertion greatly fatigued me; but\nmy convalescence had commenced, and proceeded regularly. In another\nfortnight I was able to leave my chamber.\n\nOne of my first duties on my recovery was to introduce Clerval to the\nseveral professors of the university. In doing this, I underwent a\nkind of rough usage, ill befitting the wounds that my mind had\nsustained. Ever since the fatal night, the end of my labours, and the\nbeginning of my misfortunes, I had conceived a violent antipathy even\nto the name of natural philosophy. When I was otherwise quite restored\nto health, the sight of a chemical instrument would renew all the agony",
+      "cosine_distance": 0.3339487910270691
+    }
+  ]
+}

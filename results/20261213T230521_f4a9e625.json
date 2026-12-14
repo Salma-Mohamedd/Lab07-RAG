@@ -1,0 +1,45 @@
+{
+  "run_id": "20261213T230521_f4a9e625",
+  "timestamp_utc": "2026-12-13T23:05:21.326882+00:00",
+  "dataset": "advanced",
+  "experiment": "A",
+  "question_id": "Q3",
+  "question": "Who is Robert Walton writing his letters to?",
+  "embedding": "nomic",
+  "embedding_model": "nomic-embed-text",
+  "top_k": 3,
+  "thinking": false,
+  "model": "qwen3.5:4b",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 2048
+  },
+  "source_sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+  "retrieval_s": 3.8298,
+  "generation_s": 53.5687,
+  "total_s": 57.4411,
+  "ollama_load_s": 0.0422,
+  "done_reason": "stop",
+  "status": "ok",
+  "thinking_output_present": false,
+  "answer": "Robert Walton writes his letters to his sister, Mrs. Saville [chunk_0016]. He addresses her directly as \"My dear Sister\" in Letter 3 [chunk_0017]. The provided context does not contain enough information about any other recipients of his correspondence.",
+  "chunks": [
+    {
+      "id": "chunk_0009",
+      "text": "r\nlove and kindness.\n\nYour affectionate brother,\n\nR. Walton\n\n\n\n\nLetter 2\n\n_To Mrs. Saville, England._\n\nArchangel, 28th March, 17—.\n\n\nHow slowly the time passes here, encompassed as I am by frost and snow!\nYet a second step is taken towards my enterprise. I have hired a\nvessel and am occupied in collecting my sailors; those whom I have\nalready engaged appear to be men on whom I can depend and are certainly\npossessed of dauntless courage.\n\nBut I have one want which I have never yet been able to satisfy, and the\nabsence of the object of which I now feel as a most severe evil, I have no\nfriend, Margaret: when I am glowing with the enthusiasm of success, there\nwill be none to participate my joy; if I am assailed by disappointment, no\none will endeavour to sustain me in dejection. I shall commit my thoughts\nto paper, it is true; but that is a poor medium for the communication of\nfeeling. I desire the company of a man who could sympathise with me, whose",
+      "cosine_distance": 0.2901778817176819
+    },
+    {
+      "id": "chunk_0016",
+      "text": "t imaginative of modern poets. There is something\nat work in my soul which I do not understand. I am practically\nindustrious—painstaking, a workman to execute with perseverance and\nlabour—but besides this there is a love for the marvellous, a belief\nin the marvellous, intertwined in all my projects, which hurries me out\nof the common pathways of men, even to the wild sea and unvisited\nregions I am about to explore.\n\nBut to return to dearer considerations. Shall I meet you again, after\nhaving traversed immense seas, and returned by the most southern cape of\nAfrica or America? I dare not expect such success, yet I cannot bear to\nlook on the reverse of the picture. Continue for the present to write to\nme by every opportunity: I may receive your letters on some occasions when\nI need them most to support my spirits. I love you very tenderly. \nRemember me with affection, should you never hear from me again.\n\nYour affectionate brother,\n Robert Walton\n\n\n\n\nLetter 3\n\n_To Mrs. Saville, England._",
+      "cosine_distance": 0.30282020568847656
+    },
+    {
+      "id": "chunk_0017",
+      "text": "Walton\n\n\n\n\nLetter 3\n\n_To Mrs. Saville, England._\n\nJuly 7th, 17—.\n\n\nMy dear Sister,\n\nI write a few lines in haste to say that I am safe—and well advanced\non my voyage. This letter will reach England by a merchantman now on\nits homeward voyage from Archangel; more fortunate than I, who may not\nsee my native land, perhaps, for many years. I am, however, in good\nspirits: my men are bold and apparently firm of purpose, nor do the\nfloating sheets of ice that continually pass us, indicating the dangers\nof the region towards which we are advancing, appear to dismay them. We\nhave already reached a very high latitude; but it is the height of\nsummer, and although not so warm as in England, the southern gales,\nwhich blow us speedily towards those shores which I so ardently desire\nto attain, breathe a degree of renovating warmth which I had not\nexpected.\n\nNo incidents have hitherto befallen us that would make a figure in a\nletter. One or two stiff gales and the springing of a leak are",
+      "cosine_distance": 0.304673433303833
+    }
+  ]
+}
